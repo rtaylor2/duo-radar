@@ -1,22 +1,5 @@
 [
   {
-    "key": "Apple|R066|MK1H4LL/A",
-    "Retailer": "Apple",
-    "Store": "The Fashion Mall at Keystone",
-    "City": "Indianapolis",
-    "State": "Indiana",
-    "ZIP": "",
-    "Storage": "512GB",
-    "Color": "Night Sky",
-    "Part": "MK1H4LL/A",
-    "Store ID": "R066",
-    "lat": 39.9141,
-    "lon": -86.11181,
-    "observed_at": "2026-11-29T02:21:53Z",
-    "source_url": "https://pickupchecker.com/stores/indiana/indianapolis/thefashionmallatkeystone",
-    "pickup_url": null
-  },
-  {
     "key": "Apple|R228|MK1F4LL/A",
     "Retailer": "Apple",
     "Store": "Park Meadows",

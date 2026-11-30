@@ -1,56 +1,15 @@
 {
   "initialized": true,
   "active": [
-    "Apple|R022|MK1H4LL/A",
-    "Apple|R095|MK1E4LL/A",
     "Apple|R115|MK1E4LL/A",
-    "Apple|R115|MK1F4LL/A",
     "Apple|R167|MK1E4LL/A",
     "Apple|R214|MK1E4LL/A",
     "Apple|R262|MK1F4LL/A",
     "Apple|R288|MK1E4LL/A",
     "Apple|R288|MK1F4LL/A",
-    "Apple|R312|MK1F4LL/A",
     "Apple|R492|MK1E4LL/A",
     "Apple|R492|MK1F4LL/A"
   ],
-  "last_poll": "2026-11-30T00:55:34.334051+00:00",
-  "last_new": [
-    {
-      "key": "Apple|R288|MK1E4LL/A",
-      "Retailer": "Apple",
-      "Store": "Fritz Farm",
-      "City": "Lexington",
-      "State": "Kentucky",
-      "ZIP": "",
-      "Storage": "256GB",
-      "Color": "Star White",
-      "Part": "MK1E4LL/A",
-      "Store ID": "R288",
-      "lat": 37.977139,
-      "lon": -84.528169,
-      "observed_at": "2026-11-30T00:55:07Z",
-      "source_url": "https://pickupchecker.com/stores/kentucky/lexington/fritzfarm",
-      "pickup_url": null,
-      "detected_at": "2026-11-30T00:55:34.334053+00:00"
-    },
-    {
-      "key": "Apple|R022|MK1H4LL/A",
-      "Retailer": "Apple",
-      "Store": "Rosedale Center",
-      "City": "Roseville",
-      "State": "Minnesota",
-      "ZIP": "",
-      "Storage": "512GB",
-      "Color": "Night Sky",
-      "Part": "MK1H4LL/A",
-      "Store ID": "R022",
-      "lat": 45.012576,
-      "lon": -93.173237,
-      "observed_at": "2026-11-30T00:55:04Z",
-      "source_url": "https://pickupchecker.com/stores/minnesota/roseville/rosedalecenter",
-      "pickup_url": null,
-      "detected_at": "2026-11-30T00:55:34.334055+00:00"
-    }
-  ]
+  "last_poll": "2026-11-30T09:10:59.703671+00:00",
+  "last_new": []
 }

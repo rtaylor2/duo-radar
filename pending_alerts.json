@@ -66,5 +66,22 @@
     "observed_at": "2026-12-14T01:45:57Z",
     "source_url": "https://pickupchecker.com/stores/north-carolina/greensboro/friendlycenter",
     "pickup_url": null
+  },
+  {
+    "key": "Apple|R102|MK1G4LL/A",
+    "Retailer": "Apple",
+    "Store": "Christiana Mall",
+    "City": "Newark",
+    "State": "Delaware",
+    "ZIP": "",
+    "Storage": "512GB",
+    "Color": "Star White",
+    "Part": "MK1G4LL/A",
+    "Store ID": "R102",
+    "lat": 39.679231,
+    "lon": -75.653211,
+    "observed_at": "2026-12-14T16:23:35Z",
+    "source_url": "https://pickupchecker.com/stores/delaware/newark/christianamall",
+    "pickup_url": null
   }
 ]

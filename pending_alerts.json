@@ -338,5 +338,39 @@
     "observed_at": "2026-12-25T05:44:48Z",
     "source_url": "https://pickupchecker.com/stores/washington/seattle/universityvillage",
     "pickup_url": null
+  },
+  {
+    "key": "Apple|R015|MK1L4LL/A",
+    "Retailer": "Apple",
+    "Store": "Fashion Island",
+    "City": "Newport Beach",
+    "State": "California",
+    "ZIP": "",
+    "Storage": "1TB",
+    "Color": "Night Sky",
+    "Part": "MK1L4LL/A",
+    "Store ID": "R015",
+    "lat": 33.61502,
+    "lon": -117.87673,
+    "observed_at": "2026-12-25T12:38:48Z",
+    "source_url": "https://pickupchecker.com/stores/california/newport-beach/fashionisland",
+    "pickup_url": null
+  },
+  {
+    "key": "Apple|R073|MK1J4LL/A",
+    "Retailer": "Apple",
+    "Store": "Ala Moana",
+    "City": "Honolulu",
+    "State": "Hawaii",
+    "ZIP": "",
+    "Storage": "1TB",
+    "Color": "Star White",
+    "Part": "MK1J4LL/A",
+    "Store ID": "R073",
+    "lat": 21.29023622211,
+    "lon": -157.842305770593,
+    "observed_at": "2026-12-25T12:38:44Z",
+    "source_url": "https://pickupchecker.com/stores/hawaii/honolulu/alamoana",
+    "pickup_url": null
   }
 ]

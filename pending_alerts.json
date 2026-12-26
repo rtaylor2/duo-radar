@@ -1,1 +1,53 @@
-[]
+[
+  {
+    "key": "Apple|R102|MK1H4LL/A",
+    "Retailer": "Apple",
+    "Store": "Christiana Mall",
+    "City": "Newark",
+    "State": "Delaware",
+    "ZIP": "",
+    "Storage": "512GB",
+    "Color": "Night Sky",
+    "Part": "MK1H4LL/A",
+    "Store ID": "R102",
+    "lat": 39.679231,
+    "lon": -75.653211,
+    "observed_at": "2026-12-26T15:54:13Z",
+    "source_url": "https://pickupchecker.com/stores/delaware/newark/christianamall",
+    "pickup_url": null
+  },
+  {
+    "key": "Apple|R184|MK1R4LL/A",
+    "Retailer": "Apple",
+    "Store": "Perimeter",
+    "City": "Atlanta",
+    "State": "Georgia",
+    "ZIP": "",
+    "Storage": "2TB",
+    "Color": "Night Sky",
+    "Part": "MK1R4LL/A",
+    "Store ID": "R184",
+    "lat": 33.92409,
+    "lon": -84.34062,
+    "observed_at": "2026-12-26T15:54:14Z",
+    "source_url": "https://pickupchecker.com/stores/georgia/atlanta/perimeter",
+    "pickup_url": null
+  },
+  {
+    "key": "Apple|R184|MK1H4LL/A",
+    "Retailer": "Apple",
+    "Store": "Perimeter",
+    "City": "Atlanta",
+    "State": "Georgia",
+    "ZIP": "",
+    "Storage": "512GB",
+    "Color": "Night Sky",
+    "Part": "MK1H4LL/A",
+    "Store ID": "R184",
+    "lat": 33.92409,
+    "lon": -84.34062,
+    "observed_at": "2026-12-26T15:54:14Z",
+    "source_url": "https://pickupchecker.com/stores/georgia/atlanta/perimeter",
+    "pickup_url": null
+  }
+]

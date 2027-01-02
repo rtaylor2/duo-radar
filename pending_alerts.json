@@ -49,5 +49,22 @@
     "observed_at": "2027-01-02T07:24:34Z",
     "source_url": "https://pickupchecker.com/stores/virginia/virginia-beach/lynnhavenmall",
     "pickup_url": null
+  },
+  {
+    "key": "Apple|R228|MK1H4LL/A",
+    "Retailer": "Apple",
+    "Store": "Park Meadows",
+    "City": "Lone Tree",
+    "State": "Colorado",
+    "ZIP": "",
+    "Storage": "512GB",
+    "Color": "Night Sky",
+    "Part": "MK1H4LL/A",
+    "Store ID": "R228",
+    "lat": 39.562176,
+    "lon": -104.875562,
+    "observed_at": "2027-01-02T14:41:25Z",
+    "source_url": "https://pickupchecker.com/stores/colorado/lone-tree/parkmeadows",
+    "pickup_url": null
   }
 ]
